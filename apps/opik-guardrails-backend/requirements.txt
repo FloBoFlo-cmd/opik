@@ -1,7 +1,7 @@
 flask==3.1.0
 gunicorn==23.0.0
 torch==2.6.0
-transformers==4.51.1
+transformers==5.3.0
 accelerate==1.6.0  # for optimized GPU utilization
 presidio-analyzer==2.2.358
 spacy==3.8.5  # Download the en_core_web_lg model with: python -m spacy download en_core_web_lg
